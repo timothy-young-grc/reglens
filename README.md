@@ -41,7 +41,7 @@ The closest open-source projects, [ai-regulation-tracker](https://github.com/bri
 Requires Node.js 22.13 or later. No dependencies.
 
 ```sh
-git clone <repository-url> && cd reglens
+git clone https://github.com/timothy-young-grc/reglens.git && cd reglens
 npm test                                   # 50 tests, offline
 node bin/reglens.js sources --check        # confirm every feed answers from your network
 node bin/reglens.js run --week 2026-W51    # fetch, classify, write reglens-output/2026-W51/
