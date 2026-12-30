@@ -42,7 +42,7 @@ Requires Node.js 22.13 or later. No dependencies.
 
 ```sh
 git clone https://github.com/timothy-young-grc/reglens.git && cd reglens
-npm test                                   # 50 tests, offline
+npm test                                   # 51 tests, offline
 node bin/reglens.js sources --check        # confirm every feed answers from your network
 node bin/reglens.js run --week 2026-W51    # fetch, classify, write reglens-output/2026-W51/
 ```

@@ -67,6 +67,13 @@ test("charset: Windows-1252 OCC feed decodes its apostrophe", () => {
   assert.equal(sniffCharset(Buffer.from("<x/>"), "text/xml; charset=ISO-8859-1"), "iso-8859-1");
 });
 
+test("charset: Windows-1252 high block decodes the same on every Node version", () => {
+  const { decodeWindows1252 } = require("../src/decode.js");
+  const bytes = Buffer.from([0x80, 0x85, 0x91, 0x92, 0x93, 0x94, 0x96, 0x97, 0x99, 0x81, 0xe9, 0x41]);
+  assert.equal(decodeWindows1252(bytes), "\u20ac\u2026\u2018\u2019\u201c\u201d\u2013\u2014\u2122\u0081\u00e9A");
+  assert.equal(decodeBytes(Buffer.from([0x92]), "text/plain; charset=iso-8859-1").text, "\u2019");
+});
+
 test("feeds: every captured fixture parses with dated items and links", () => {
   for (const f of ["frb-bcreg.xml", "frb-sr-letters.xml", "cfpb-newsroom.xml", "fsb.xml", "nist-news.xml"]) {
     const feed = parseFeed(decodeBytes(fixture(f)).text);

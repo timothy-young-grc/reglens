@@ -16,7 +16,7 @@ Rebuilt from the 0.1.0 prototype as a command-line tool and library.
 - SR 26-2 section table (with pages) and FS AI RMF function table as the only source of references, plus SR 26-2's generative and agentic AI scope note.
 - Weekly digest in Markdown, self-contained HTML (Content Security Policy, no scripts) and JSON, with coverage table and input hash.
 - Labelled evaluation set of 40 items and `reglens eval`.
-- 50 offline tests, CI on Node 22 and 24 with a reproducibility check, and a scheduled weekly digest workflow.
+- 51 offline tests, CI on Node 22 and 24 with a reproducibility check, and a scheduled weekly digest workflow.
 
 ### Changed
 - Licensed under the Apache License 2.0, with an SPDX identifier in every source file and a NOTICE file.
