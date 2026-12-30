@@ -1,0 +1,47 @@
+name: Weekly digest
+
+# Fetches the official feeds, classifies, and builds last week's digest.
+# Output is uploaded as a workflow artifact; nothing is committed or sent.
+# The model-based classifier runs only if an ANTHROPIC_API_KEY secret exists.
+
+on:
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "ISO week, e.g. 2026-W51 (default: last week)"
+        required: false
+  schedule:
+    - cron: "0 13 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.x"
+      - name: Install the optional SDK when a key is configured
+        if: env.ANTHROPIC_API_KEY != ''
+        run: npm install --no-save @anthropic-ai/sdk
+      - name: Build digest
+        run: |
+          CLASSIFIER=rules
+          if [ -n "$ANTHROPIC_API_KEY" ]; then CLASSIFIER=anthropic; fi
+          WEEK_ARG=""
+          if [ -n "${{ github.event.inputs.week }}" ]; then WEEK_ARG="--week ${{ github.event.inputs.week }}"; fi
+          set +e
+          node bin/reglens.js run $WEEK_ARG --classifier "$CLASSIFIER" --out-dir digest-output
+          code=$?
+          set -e
+          # 1 means the digest was built but at least one source failed; the digest lists which.
+          if [ "$code" -gt 1 ]; then exit "$code"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reglens-digest
+          path: digest-output/

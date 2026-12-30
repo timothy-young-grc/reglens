@@ -1,0 +1,5 @@
+node_modules/
+reglens-output/
+digest-output/
+.env
+.DS_Store

@@ -1,0 +1,199 @@
+{
+  "alsoNoted": [],
+  "brief": "7 publications in this window from 7 of 7 sources read; 1 concern AI or model risk. Highest priority: NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence (NIST, 2026-12-17), rated low.",
+  "builtFrom": {
+    "classifiedSha256": "c484f410e9f79b0db21d8aa6f066a6ee5ab3980bf4ecb6d6220744ad1b51fcb7",
+    "classifier": "rules",
+    "fetchedAt": "2026-12-28T00:00:00.000Z"
+  },
+  "byCategory": {
+    "GENERATIVE_AI": 1
+  },
+  "counts": {
+    "adjacent": 1,
+    "inWindow": 7,
+    "outOfScope": 5,
+    "relevant": 1,
+    "sourcesFailed": 0,
+    "sourcesOk": 7,
+    "undatedExcluded": 0
+  },
+  "engine": "0.2.0",
+  "frameworks": {
+    "fsAiRmf": {
+      "id": "FS AI RMF",
+      "title": "Financial Services AI Risk Management Framework v1.0",
+      "url": "https://cyberriskinstitute.org/artificial-intelligence-risk-management/"
+    },
+    "sr26_2": {
+      "id": "SR 26-2",
+      "issued": "2026-04-17",
+      "scopeNote": "SR 26-2 footnote 3 (p. 3) places generative AI and agentic AI models outside its scope. Items about them are relevant to model risk practice but are not covered by SR 26-2 itself.",
+      "title": "Revised Guidance on Model Risk Management",
+      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm"
+    }
+  },
+  "note": null,
+  "reviewSteps": [
+    {
+      "because": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "category": "GENERATIVE_AI",
+      "step": "Decide which internal standard governs the affected generative or agentic AI use, since SR 26-2 does not."
+    }
+  ],
+  "schema": "reglens.digest/1",
+  "sources": [
+    {
+      "agency": "FRB",
+      "error": null,
+      "id": "frb-bcreg",
+      "itemsInWindow": 1,
+      "ok": true
+    },
+    {
+      "agency": "FRB",
+      "error": null,
+      "id": "frb-sr-letters",
+      "itemsInWindow": 0,
+      "ok": true
+    },
+    {
+      "agency": "OCC",
+      "error": null,
+      "id": "occ-bulletins",
+      "itemsInWindow": 1,
+      "ok": true
+    },
+    {
+      "agency": "CFPB",
+      "error": null,
+      "id": "cfpb-newsroom",
+      "itemsInWindow": 0,
+      "ok": true
+    },
+    {
+      "agency": "FSB",
+      "error": null,
+      "id": "fsb",
+      "itemsInWindow": 3,
+      "ok": true
+    },
+    {
+      "agency": "NIST",
+      "error": null,
+      "id": "nist-news",
+      "itemsInWindow": 2,
+      "ok": true
+    },
+    {
+      "agency": "Federal Register",
+      "error": null,
+      "id": "fr-banking-rules",
+      "itemsInWindow": 0,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "agency": "NIST",
+      "category": "GENERATIVE_AI",
+      "categoryLabel": "Generative and agentic AI",
+      "classifier": "rules@0.2.0",
+      "deadline": null,
+      "documentType": "ANNOUNCEMENT",
+      "evidence": [
+        {
+          "field": "title",
+          "matched": [
+            "Deepfakes"
+          ],
+          "quote": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence"
+        }
+      ],
+      "horizon": "WATCH",
+      "id": "479f335b146c7a7f",
+      "published": "2026-12-17",
+      "rationale": "In scope because of \"Deepfakes\" in the title. Filed under Generative and agentic AI because of \"Deepfakes\" in the title.",
+      "references": {
+        "fsAiRmf": [
+          {
+            "function": "Govern"
+          },
+          {
+            "function": "Map"
+          },
+          {
+            "function": "Measure"
+          },
+          {
+            "function": "Manage"
+          }
+        ],
+        "sr26_2": [
+          {
+            "name": "Purpose and Scope",
+            "pages": "2-3",
+            "section": "II"
+          }
+        ]
+      },
+      "relevance": "ai",
+      "scopeNote": "SR 26-2 footnote 3 (p. 3) places generative AI and agentic AI models outside its scope. Items about them are relevant to model risk practice but are not covered by SR 26-2 itself.",
+      "secondary": [],
+      "source": "nist-news",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "urgency": "LOW",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+    }
+  ],
+  "watch": [
+    {
+      "agency": "FSB",
+      "category": "INTERNATIONAL_ALIGNMENT",
+      "categoryLabel": "International standards",
+      "classifier": "rules@0.2.0",
+      "deadline": null,
+      "documentType": "SPEECH",
+      "evidence": [
+        {
+          "field": "title",
+          "matched": [
+            "FSB"
+          ],
+          "quote": "Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and supervisory modernisation"
+        },
+        {
+          "field": "summary",
+          "matched": [
+            "FSB"
+          ],
+          "quote": "Remarks opening the FSB outreach event on the consultation report."
+        }
+      ],
+      "horizon": "WATCH",
+      "id": "71ef4173c0379ef5",
+      "published": "2026-12-15",
+      "rationale": "Adjacent: strong governance terms but no AI or model risk terms. Filed under International standards because of \"FSB\" in the title and \"FSB\" in the summary.",
+      "references": {
+        "fsAiRmf": [
+          {
+            "function": "Govern"
+          }
+        ],
+        "sr26_2": []
+      },
+      "relevance": "adjacent",
+      "scopeNote": null,
+      "secondary": [],
+      "source": "fsb",
+      "title": "Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and supervisory modernisation",
+      "urgency": "LOW",
+      "url": "https://www.fsb.org/2026/12/introductory-remarks-by-michelle-w-bowman-at-the-fsb-virtual-outreach-event-on-the-consultation-report-for-regulatory-and-supervisory-modernisation/"
+    }
+  ],
+  "window": {
+    "end": "2026-12-21T00:00:00.000Z",
+    "label": "2026-W51",
+    "start": "2026-12-14T00:00:00.000Z"
+  }
+}

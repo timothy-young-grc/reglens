@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test fixture. Structure and titles as published on 2026-12-28; descriptions shortened. -->
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>Financial Stability Board</title>
+  <link>https://www.fsb.org</link>
+  <description>Financial Stability Board</description>
+  <lastBuildDate>Mon, 21 Dec 2026 10:34:11 +0000</lastBuildDate>
+  <item>
+    <title>Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and supervisory modernisation</title>
+    <link>https://www.fsb.org/2026/12/introductory-remarks-by-michelle-w-bowman-at-the-fsb-virtual-outreach-event-on-the-consultation-report-for-regulatory-and-supervisory-modernisation/</link>
+    <pubDate>Tue, 15 Dec 2026 12:01:51 +0000</pubDate>
+    <description><![CDATA[<p>Remarks opening the FSB outreach event on the consultation report.</p>]]></description>
+  </item>
+  <item>
+    <title>Global Monitoring Report on Nonbank Financial Intermediation 2026</title>
+    <link>https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/</link>
+    <pubDate>Tue, 15 Dec 2026 08:00:01 +0000</pubDate>
+    <description><![CDATA[<p>Annual monitoring of nonbank financial intermediation.</p>]]></description>
+  </item>
+  <item>
+    <title>Global Monitoring Report on Nonbank Financial Intermediation 2026: Methodological note for report and dashboard</title>
+    <link>https://www.fsb.org/uploads/P151226-2.pdf</link>
+    <pubDate>Tue, 15 Dec 2026 08:00:01 +0000</pubDate>
+    <description></description>
+  </item>
+</channel>
+</rss>

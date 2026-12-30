@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="Windows-1252" ?>
+<!-- Test fixture. Structure, encoding quirks and titles as published on 2026-12-28; descriptions shortened. -->
+<rss version="2.0" xmlns:cf="http://www.microsoft.com/schemas/rss/core/2005">
+<channel>
+<title>OCC Bulletins</title>
+<link>/rss/occ_bulletins.xml</link>
+<description></description>
+<pubdate>22 Dec 2026 18:00:00 -0500</pubdate>
+<cf:treatAs>list</cf:treatAs>
+<item>
+<title>GENIUS Act: Operational Backstop Requirement</title>
+<description>The Office of the Comptroller of the Currency (OCC) final regulations implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act.</description>
+<pubDate>22 Dec 2026 18:00:00 -0500</pubDate>
+<link>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html</link>
+<author>OCC</author>
+<category>Bulletin</category>
+<source url="https://www.occ.gov/rss/occ_bulletins.xml">OCC Bulletins</source>
+</item>
+<item>
+<title>Home Mortgage Disclosure Act: FFIEC’s 2026 &#39;A Guide to HMDA Reporting: Getting It Right!&#39;</title>
+<description>The Office of the Comptroller of the Currency (OCC) is announcing the issuance of the Federal Financial Institutions Examination Council guide.</description>
+<pubDate>22 Dec 2026 09:00:00 -0500</pubDate>
+<link>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-66.html</link>
+<author>OCC</author>
+<category>Bulletin</category>
+</item>
+<item>
+<title>GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests</title>
+<description>The Office of the Comptroller of the Currency (OCC) is issuing this bulletin to announce to the industry its readiness to accept applications.</description>
+<pubDate>14 Dec 2026 12:00:04 -0500</pubDate>
+<link>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html</link>
+<author>OCC</author>
+<category>Bulletin</category>
+</item>
+</channel>
+</rss>

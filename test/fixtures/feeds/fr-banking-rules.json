@@ -1,0 +1,51 @@
+{
+  "description": "Test fixture. Shape of the Federal Register documents.json response; titles, numbers, dates and URLs as published, abstracts abridged. comments_close_on and effective_on values are illustrative.",
+  "count": 3,
+  "total_pages": 1,
+  "results": [
+    {
+      "title": "Unsafe or Unsound Practices, Matters Requiring Attention",
+      "type": "Rule",
+      "abstract": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) are adopting a final rule.",
+      "document_number": "2026-17823",
+      "html_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17823/unsafe-or-unsound-practices-matters-requiring-attention",
+      "publication_date": "2026-09-01",
+      "agencies": [
+        { "name": "Treasury Department", "slug": "treasury-department" },
+        { "name": "Comptroller of the Currency", "slug": "comptroller-of-the-currency" },
+        { "name": "Federal Deposit Insurance Corporation", "slug": "federal-deposit-insurance-corporation" }
+      ],
+      "comments_close_on": null,
+      "effective_on": "2026-10-01"
+    },
+    {
+      "title": "Expanded Examination Cycle for Certain Small Insured Depository Institutions and U.S. Branches and Agencies of Foreign Banks",
+      "type": "Rule",
+      "abstract": "The OCC, Board, and FDIC (collectively, the Agencies) are jointly issuing and requesting public comment on an interim final rule.",
+      "document_number": "2026-18766",
+      "html_url": "https://www.federalregister.gov/documents/2026/09/14/2026-18766/expanded-examination-cycle-for-certain-small-insured-depository-institutions-and-us-branches-and",
+      "publication_date": "2026-09-14",
+      "agencies": [
+        { "name": "Comptroller of the Currency", "slug": "comptroller-of-the-currency" },
+        { "name": "Federal Reserve System", "slug": "federal-reserve-system" },
+        { "name": "Federal Deposit Insurance Corporation", "slug": "federal-deposit-insurance-corporation" }
+      ],
+      "comments_close_on": "2026-11-13",
+      "effective_on": null
+    },
+    {
+      "title": "Financial Data Transparency Act Joint Data Standards",
+      "type": "Rule",
+      "abstract": "The OCC, Board, FDIC, NCUA, CFPB, FHFA, CFTC, SEC, and Treasury are publishing a final joint rule to establish data standards.",
+      "document_number": "2026-12787",
+      "html_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12787/financial-data-transparency-act-joint-data-standards",
+      "publication_date": "2026-06-25",
+      "agencies": [
+        { "name": "Comptroller of the Currency", "slug": "comptroller-of-the-currency" },
+        { "name": "Consumer Financial Protection Bureau", "slug": "consumer-financial-protection-bureau" }
+      ],
+      "comments_close_on": null,
+      "effective_on": null
+    }
+  ]
+}

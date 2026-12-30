@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic Atom feed for parser tests only. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">Example regulator</title>
+  <entry>
+    <title type="html">Guidance on &lt;em&gt;generative&lt;/em&gt; AI &amp;amp; vendor models</title>
+    <link rel="alternate" href="https://example.gov/a"/>
+    <link rel="enclosure" href="https://example.gov/a.pdf"/>
+    <id>tag:example.gov,2026:a</id>
+    <updated>2026-12-16T10:00:00-05:00</updated>
+    <summary>Comments must be received on or before January 20, 2027.</summary>
+    <category term="Supervision"/>
+  </entry>
+</feed>

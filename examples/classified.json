@@ -1,0 +1,922 @@
+{
+  "classifier": "rules",
+  "items": [
+    {
+      "agency": "FSB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "REPORT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "1ab5152cc71b794d",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {
+          "INTERNATIONAL_ALIGNMENT": 2
+        },
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "1ab5152cc71b794d",
+      "published": "2026-12-15T08:00:01.000Z",
+      "source": "fsb",
+      "summary": "",
+      "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026: Methodological note for report and dashboard",
+      "url": "https://www.fsb.org/uploads/P151226-2.pdf"
+    },
+    {
+      "agency": "CFPB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "ANNOUNCEMENT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "1b712c0c3906b26b",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "1b712c0c3906b26b",
+      "published": "2026-12-02T05:00:00.000Z",
+      "source": "cfpb-newsroom",
+      "summary": "",
+      "title": "CFPB Expands Financial Education Resources to Support Families’ Use of Trump Accounts",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financial-education-resources-to-support-families-use-of-trump-accounts/"
+    },
+    {
+      "agency": "CFPB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "ANNOUNCEMENT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "29a8ae58aefc7f13",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "29a8ae58aefc7f13",
+      "published": "2026-11-25T05:00:00.000Z",
+      "source": "cfpb-newsroom",
+      "summary": "",
+      "title": "Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-smaller-loan-exemption-from-appraisal-requirements-for-higher-priced-mortgage-loans/"
+    },
+    {
+      "agency": "Federal Register",
+      "categories": [
+        "Comptroller of the Currency",
+        "Federal Deposit Insurance Corporation",
+        "Treasury Department"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "FINAL_RULE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "40f7b879b77ac7bb",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": "RULE",
+      "effectiveOn": "2026-10-01T00:00:00.000Z",
+      "id": "40f7b879b77ac7bb",
+      "published": "2026-09-01T00:00:00.000Z",
+      "source": "fr-banking-rules",
+      "summary": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) are adopting a final rule.",
+      "title": "Unsafe or Unsound Practices, Matters Requiring Attention",
+      "url": "https://www.federalregister.gov/documents/2026/09/01/2026-17823/unsafe-or-unsound-practices-matters-requiring-attention"
+    },
+    {
+      "agency": "Federal Register",
+      "categories": [
+        "Comptroller of the Currency",
+        "Consumer Financial Protection Bureau"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "FINAL_RULE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "41c7fe2bd59dd265",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {
+          "CONSUMER_PROTECTION": 4
+        },
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": "RULE",
+      "effectiveOn": null,
+      "id": "41c7fe2bd59dd265",
+      "published": "2026-06-25T00:00:00.000Z",
+      "source": "fr-banking-rules",
+      "summary": "The OCC, Board, FDIC, NCUA, CFPB, FHFA, CFTC, SEC, and Treasury are publishing a final joint rule to establish data standards.",
+      "title": "Financial Data Transparency Act Joint Data Standards",
+      "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12787/financial-data-transparency-act-joint-data-standards"
+    },
+    {
+      "agency": "NIST",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "weak",
+        "deadline": null,
+        "documentType": "ANNOUNCEMENT",
+        "evidence": [
+          {
+            "basis": "RELEVANCE",
+            "field": "title",
+            "match": "Deepfakes",
+            "quote": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+            "term": "deepfake"
+          },
+          {
+            "basis": "GENERATIVE_AI",
+            "field": "title",
+            "match": "Deepfakes",
+            "quote": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+            "term": "chatbot/deepfake"
+          }
+        ],
+        "horizon": "WATCH",
+        "itemId": "479f335b146c7a7f",
+        "primary": "GENERATIVE_AI",
+        "rationale": "In scope because of \"Deepfakes\" in the title. Filed under Generative and agentic AI because of \"Deepfakes\" in the title.",
+        "references": {
+          "fsAiRmf": [
+            {
+              "function": "Govern"
+            },
+            {
+              "function": "Map"
+            },
+            {
+              "function": "Measure"
+            },
+            {
+              "function": "Manage"
+            }
+          ],
+          "sr26_2": [
+            {
+              "name": "Purpose and Scope",
+              "pages": "2-3",
+              "section": "II"
+            }
+          ]
+        },
+        "relevance": "ai",
+        "reviewStep": "Decide which internal standard governs the affected generative or agentic AI use, since SR 26-2 does not.",
+        "scopeNote": "SR 26-2 footnote 3 (p. 3) places generative AI and agentic AI models outside its scope. Items about them are relevant to model risk practice but are not covered by SR 26-2 itself.",
+        "scores": {
+          "GENERATIVE_AI": 4
+        },
+        "secondary": [],
+        "urgency": "LOW"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "479f335b146c7a7f",
+      "published": "2026-12-17T12:00:00.000Z",
+      "source": "nist-news",
+      "summary": "",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+    },
+    {
+      "agency": "FRB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "GUIDANCE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "486b681350af5f76",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "486b681350af5f76",
+      "published": "2026-12-11T19:52:00.000Z",
+      "source": "frb-sr-letters",
+      "summary": "Supervisory letter (placeholder description for tests).",
+      "title": "SR 26-11",
+      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2611.htm"
+    },
+    {
+      "agency": "FSB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "strong",
+        "deadline": null,
+        "documentType": "SPEECH",
+        "evidence": [
+          {
+            "basis": "INTERNATIONAL_ALIGNMENT",
+            "field": "title",
+            "match": "FSB",
+            "quote": "Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and",
+            "term": "FSB"
+          },
+          {
+            "basis": "INTERNATIONAL_ALIGNMENT",
+            "field": "summary",
+            "match": "FSB",
+            "quote": "Remarks opening the FSB outreach event on the consultation report.",
+            "term": "FSB"
+          }
+        ],
+        "horizon": "WATCH",
+        "itemId": "71ef4173c0379ef5",
+        "primary": "INTERNATIONAL_ALIGNMENT",
+        "rationale": "Adjacent: strong governance terms but no AI or model risk terms. Filed under International standards because of \"FSB\" in the title and \"FSB\" in the summary.",
+        "references": {
+          "fsAiRmf": [
+            {
+              "function": "Govern"
+            }
+          ],
+          "sr26_2": []
+        },
+        "relevance": "adjacent",
+        "reviewStep": "Note whether the item could become a supervisory expectation for your US operations or non-US affiliates.",
+        "scopeNote": null,
+        "scores": {
+          "INTERNATIONAL_ALIGNMENT": 6
+        },
+        "secondary": [],
+        "urgency": "LOW"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "71ef4173c0379ef5",
+      "published": "2026-12-15T12:01:51.000Z",
+      "source": "fsb",
+      "summary": "Remarks opening the FSB outreach event on the consultation report.",
+      "title": "Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and supervisory modernisation",
+      "url": "https://www.fsb.org/2026/12/introductory-remarks-by-michelle-w-bowman-at-the-fsb-virtual-outreach-event-on-the-consultation-report-for-regulatory-and-supervisory-modernisation/"
+    },
+    {
+      "agency": "FRB",
+      "categories": [
+        "Banking and Consumer Regulatory Policy"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "ANNOUNCEMENT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "74775371bbd92ef7",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "74775371bbd92ef7",
+      "published": "2026-12-21T21:00:00.000Z",
+      "source": "frb-bcreg",
+      "summary": "Federal Reserve Board announces capital surcharges for the largest banks.",
+      "title": "Federal Reserve Board announces its additional capital requirement for the largest and most complex banks",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+      "agency": "FRB",
+      "categories": [
+        "Banking and Consumer Regulatory Policy"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "PROPOSAL",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "8180dba282188de8",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "8180dba282188de8",
+      "published": "2026-12-17T20:30:00.000Z",
+      "source": "frb-bcreg",
+      "summary": "The proposal would index fixed-dollar thresholds.",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    },
+    {
+      "agency": "OCC",
+      "categories": [
+        "Bulletin"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "GUIDANCE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "8fc04b0fa978c925",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "8fc04b0fa978c925",
+      "published": "2026-12-22T23:00:00.000Z",
+      "source": "occ-bulletins",
+      "summary": "The Office of the Comptroller of the Currency (OCC) final regulations implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act.",
+      "title": "GENIUS Act: Operational Backstop Requirement",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html"
+    },
+    {
+      "agency": "NIST",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "REPORT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "955634cd4a03d65f",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "955634cd4a03d65f",
+      "published": "2026-12-18T12:00:00.000Z",
+      "source": "nist-news",
+      "summary": "",
+      "title": "NIST Report Assesses Wind Damage From Hurricane Ian's Landfall in Florida",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida"
+    },
+    {
+      "agency": "FRB",
+      "categories": [
+        "Banking and Consumer Regulatory Policy"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "FINAL_RULE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "9ce4ebd9066d7f81",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "9ce4ebd9066d7f81",
+      "published": "2026-12-10T16:45:00.000Z",
+      "source": "frb-bcreg",
+      "summary": "Final rules issued jointly by the banking agencies.",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+      "agency": "Federal Register",
+      "categories": [
+        "Comptroller of the Currency",
+        "Federal Deposit Insurance Corporation",
+        "Federal Reserve System"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "FINAL_RULE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "b873f9a671d408b9",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": "2026-11-13T00:00:00.000Z",
+      "documentType": "RULE",
+      "effectiveOn": null,
+      "id": "b873f9a671d408b9",
+      "published": "2026-09-14T00:00:00.000Z",
+      "source": "fr-banking-rules",
+      "summary": "The OCC, Board, and FDIC (collectively, the Agencies) are jointly issuing and requesting public comment on an interim final rule.",
+      "title": "Expanded Examination Cycle for Certain Small Insured Depository Institutions and U.S. Branches and Agencies of Foreign Banks",
+      "url": "https://www.federalregister.gov/documents/2026/09/14/2026-18766/expanded-examination-cycle-for-certain-small-insured-depository-institutions-and-us-branches-and"
+    },
+    {
+      "agency": "FRB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "weak",
+        "deadline": null,
+        "documentType": "GUIDANCE",
+        "evidence": [
+          {
+            "basis": "RELEVANCE",
+            "field": "summary",
+            "match": "Model Risk",
+            "quote": "Revised Guidance on Model Risk Management",
+            "term": "model risk"
+          },
+          {
+            "basis": "RELEVANCE",
+            "field": "title",
+            "match": "SR 26-2",
+            "quote": "SR 26-2",
+            "term": "SR 26-2"
+          },
+          {
+            "basis": "MODEL_CLASSIFICATION",
+            "field": "summary",
+            "match": "Model Risk Management",
+            "quote": "Revised Guidance on Model Risk Management",
+            "term": "model risk management"
+          }
+        ],
+        "horizon": "IMMEDIATE",
+        "itemId": "babbef078661fe96",
+        "primary": "MODEL_CLASSIFICATION",
+        "rationale": "In scope because of \"Model Risk\" in the summary and \"SR 26-2\" in the title. Filed under Model classification and scope because of \"Model Risk Management\" in the summary.",
+        "references": {
+          "fsAiRmf": [
+            {
+              "function": "Map"
+            }
+          ],
+          "sr26_2": [
+            {
+              "name": "Purpose and Scope",
+              "pages": "2-3",
+              "section": "II"
+            },
+            {
+              "name": "Overview of Model Risk and Model Risk Management",
+              "pages": "3-5",
+              "section": "III"
+            }
+          ]
+        },
+        "relevance": "model-risk",
+        "reviewStep": "Check whether the item changes what your inventory treats as a model or AI use case, or how it is tiered.",
+        "scopeNote": null,
+        "scores": {
+          "MODEL_CLASSIFICATION": 2
+        },
+        "secondary": [],
+        "urgency": "HIGH"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "babbef078661fe96",
+      "published": "2026-04-17T19:30:00.000Z",
+      "source": "frb-sr-letters",
+      "summary": "Revised Guidance on Model Risk Management",
+      "title": "SR 26-2",
+      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm"
+    },
+    {
+      "agency": "OCC",
+      "categories": [
+        "Bulletin"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "GUIDANCE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "c913076e838da770",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {},
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "c913076e838da770",
+      "published": "2026-12-14T17:00:04.000Z",
+      "source": "occ-bulletins",
+      "summary": "The Office of the Comptroller of the Currency (OCC) is issuing this bulletin to announce to the industry its readiness to accept applications.",
+      "title": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"
+    },
+    {
+      "agency": "FSB",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "REPORT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "d2e2aa0fde487caa",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {
+          "INTERNATIONAL_ALIGNMENT": 2
+        },
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "d2e2aa0fde487caa",
+      "published": "2026-12-15T08:00:01.000Z",
+      "source": "fsb",
+      "summary": "Annual monitoring of nonbank financial intermediation.",
+      "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+      "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/"
+    },
+    {
+      "agency": "CFPB",
+      "categories": [
+        "Mortgages"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "ANNOUNCEMENT",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "e2ea27a8e0bd0304",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {
+          "CONSUMER_PROTECTION": 2
+        },
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "e2ea27a8e0bd0304",
+      "published": "2026-12-10T05:00:00.000Z",
+      "source": "cfpb-newsroom",
+      "summary": "",
+      "title": "CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/"
+    },
+    {
+      "agency": "NIST",
+      "categories": [],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "weak",
+        "deadline": null,
+        "documentType": "PROPOSAL",
+        "evidence": [
+          {
+            "basis": "RELEVANCE",
+            "field": "title",
+            "match": "Super Intelligence",
+            "quote": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+            "term": "superintelligence"
+          },
+          {
+            "basis": "GENERATIVE_AI",
+            "field": "title",
+            "match": "Super Intelligence",
+            "quote": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+            "term": "frontier AI"
+          }
+        ],
+        "horizon": "90_DAYS",
+        "itemId": "f4299c4c8ccd85bf",
+        "primary": "GENERATIVE_AI",
+        "rationale": "In scope because of \"Super Intelligence\" in the title. Filed under Generative and agentic AI because of \"Super Intelligence\" in the title.",
+        "references": {
+          "fsAiRmf": [
+            {
+              "function": "Govern"
+            },
+            {
+              "function": "Map"
+            },
+            {
+              "function": "Measure"
+            },
+            {
+              "function": "Manage"
+            }
+          ],
+          "sr26_2": [
+            {
+              "name": "Purpose and Scope",
+              "pages": "2-3",
+              "section": "II"
+            }
+          ]
+        },
+        "relevance": "ai",
+        "reviewStep": "Decide which internal standard governs the affected generative or agentic AI use, since SR 26-2 does not.",
+        "scopeNote": null,
+        "scores": {
+          "GENERATIVE_AI": 4
+        },
+        "secondary": [],
+        "urgency": "MEDIUM"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "f4299c4c8ccd85bf",
+      "published": "2026-12-09T12:00:00.000Z",
+      "source": "nist-news",
+      "summary": "",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "agency": "OCC",
+      "categories": [
+        "Bulletin"
+      ],
+      "classification": {
+        "classifier": "rules@0.2.0",
+        "confidence": "none",
+        "deadline": null,
+        "documentType": "GUIDANCE",
+        "evidence": [],
+        "horizon": null,
+        "itemId": "f4b999e360ad4f50",
+        "primary": null,
+        "rationale": "No AI, model risk or strong governance terms found in the title or summary.",
+        "references": {
+          "fsAiRmf": [],
+          "sr26_2": []
+        },
+        "relevance": "out-of-scope",
+        "reviewStep": null,
+        "scopeNote": null,
+        "scores": {
+          "DOCUMENTATION_STANDARDS": 2
+        },
+        "secondary": [],
+        "urgency": "NONE"
+      },
+      "commentsCloseOn": null,
+      "documentType": null,
+      "effectiveOn": null,
+      "id": "f4b999e360ad4f50",
+      "published": "2026-12-22T14:00:00.000Z",
+      "source": "occ-bulletins",
+      "summary": "The Office of the Comptroller of the Currency (OCC) is announcing the issuance of the Federal Financial Institutions Examination Council guide.",
+      "title": "Home Mortgage Disclosure Act: FFIEC’s 2026 'A Guide to HMDA Reporting: Getting It Right!'",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-66.html"
+    }
+  ],
+  "schema": "reglens.classified/1",
+  "snapshot": {
+    "engine": "0.2.0",
+    "fetchedAt": "2026-12-28T00:00:00.000Z",
+    "sources": [
+      {
+        "agency": "FRB",
+        "error": null,
+        "id": "frb-bcreg",
+        "itemCount": 3,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.federalreserve.gov/feeds/press_bcreg.xml"
+      },
+      {
+        "agency": "FRB",
+        "error": null,
+        "id": "frb-sr-letters",
+        "itemCount": 2,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.federalreserve.gov/feeds/bankinginfo-rss.xml"
+      },
+      {
+        "agency": "OCC",
+        "error": null,
+        "id": "occ-bulletins",
+        "itemCount": 3,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.occ.gov/rss/occ_bulletins.xml"
+      },
+      {
+        "agency": "CFPB",
+        "error": null,
+        "id": "cfpb-newsroom",
+        "itemCount": 3,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.consumerfinance.gov/about-us/newsroom/feed/"
+      },
+      {
+        "agency": "FSB",
+        "error": null,
+        "id": "fsb",
+        "itemCount": 3,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.fsb.org/feed/"
+      },
+      {
+        "agency": "NIST",
+        "error": null,
+        "id": "nist-news",
+        "itemCount": 3,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.nist.gov/news-events/news/rss.xml"
+      },
+      {
+        "agency": "Federal Register",
+        "error": null,
+        "id": "fr-banking-rules",
+        "itemCount": 3,
+        "ok": true,
+        "undated": 0,
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=comptroller-of-the-currency&conditions%5Bagencies%5D%5B%5D=federal-reserve-system&conditions%5Bagencies%5D%5B%5D=federal-deposit-insurance-corporation&conditions%5Bagencies%5D%5B%5D=consumer-financial-protection-bureau&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=document_number&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=comments_close_on&fields%5B%5D=effective_on&order=newest&per_page=50"
+      }
+    ]
+  }
+}

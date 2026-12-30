@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Test fixture. Structure and titles as published on 2026-12-28; descriptions are empty here. -->
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>NIST News</title>
+    <link>https://www.nist.gov/news-events/news</link>
+    <description/>
+    <item>
+      <title>NIST Report Assesses Wind Damage From Hurricane Ian's Landfall in Florida</title>
+      <link>https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida</link>
+      <description>
+      </description>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>NIST</dc:creator>
+      <guid isPermaLink="true">https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida</guid>
+    </item>
+    <item>
+      <title>NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence</title>
+      <link>https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence</link>
+      <description/>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>NIST</dc:creator>
+      <guid isPermaLink="true">https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence</guid>
+    </item>
+    <item>
+      <title>NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment</title>
+      <link>https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks</link>
+      <description/>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>NIST</dc:creator>
+      <guid isPermaLink="true">https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks</guid>
+    </item>
+  </channel>
+</rss>

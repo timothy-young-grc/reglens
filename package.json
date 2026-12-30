@@ -1,0 +1,46 @@
+{
+  "name": "reglens",
+  "version": "0.2.0",
+  "description": "Reads US and international regulators' official feeds, classifies each publication against SR 26-2 and the FS AI RMF with quoted evidence, and builds a reproducible weekly AI governance digest.",
+  "author": "Timothy Young",
+  "private": true,
+  "license": "Apache-2.0",
+  "main": "src/index.js",
+  "bin": {
+    "reglens": "bin/reglens.js"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": "*"
+  },
+  "peerDependenciesMeta": {
+    "@anthropic-ai/sdk": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "build": "node scripts/build-examples.js",
+    "eval": "node bin/reglens.js eval",
+    "check": "npm test && npm run build && git diff --exit-code -- examples docs"
+  },
+  "keywords": [
+    "regtech",
+    "regulatory-change",
+    "ai-governance",
+    "model-risk",
+    "sr-26-2",
+    "nist-ai-rmf",
+    "banking",
+    "compliance",
+    "rss"
+  ]
+}
